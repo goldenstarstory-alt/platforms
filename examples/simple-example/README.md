@@ -1,8 +1,6 @@
-# Hostname Rewrites Example
+# Simple Example
 
-> If you're building a Platforms on Vercel, this example is for you.
-
-In this example, you'll learn how to programmatically create unique content pages for your users with a multi-tenant infrastructure using Edge Middleware. Each user gets assigned a unique subdomain when they create their account, with the (usually paid) option to add a custom domain.
+In this example, you'll learn how to build a simple multi-tenant platform on Vercel with custom domains support.
 
 For context, here are some example pages:
 
@@ -24,17 +22,6 @@ const mockDB = [
 ```
 
 When deploying your own clone of this example, you will need to replace the data fetching methods in `getStaticPaths` and `getStaticProps` with your own database of choice (BYOD, _Bring-Your-Own-Database_).
-
-To give a bit of context of how this can be applied in a real-world context, here's a starter kit that we're currently working on – it's basically a Substack clone with subdomains + custom domains functionality:
-
-- [steven.platformize.co](https://steven.platformize.co)
-- [vercel.platformize.co](https://vercel.platformize.co)
-- [retreat.platformize.co](https://retreat.platformize.co)
-- [stey.me](https://stey.me) (custom domain)
-- [vercel.pub](https://vercel.pub) (custom domain)
-- [retreat.vercel.pub](https://retreat.vercel.pub) (custom subdomain)
-
-We will be releasing this starter kit very soon, so stay tuned!
 
 ## How to Use
 
